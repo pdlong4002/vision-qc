@@ -1,0 +1,25 @@
+# Production-style local run: http://localhost:8080 (frontend + /api proxied to the backend).
+# Models and data are mounted from ./models and ./data (never baked into images).
+services:
+  backend:
+    build: ./backend
+    environment:
+      VQC_DATA_DIR: /data
+      VQC_MODELS_DIR: /models
+      VQC_BACKBONE_PATH: /models/backbone/wide_resnet50_l23.onnx
+      VQC_ZEROSHOT_DIR: /models/zeroshot
+    env_file:
+      - path: ./backend/.env  # optional: VQC_GEMINI_API_KEY etc.
+        required: false
+    volumes:
+      - ./data:/data
+      - ./models:/models
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped

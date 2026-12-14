@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+/* Style E "Bold blocks" from the design canvas (link in CLAUDE.md): ink borders, offset shadows */
+@theme {
+  --color-merino: #f5eedd; /* page ground */
+  --color-paper: #fffcf5; /* cards */
+  --color-sand: #e6dcc6; /* borders */
+  --color-sand-soft: #efe6d2; /* segmented controls, tracks */
+  --color-sand-strong: #cfc4aa; /* input borders */
+  --color-rock: #84b3ce; /* accent fills */
+  --color-mist: #d9e8f0; /* soft blue, OK */
+  --color-venice: #16587b; /* buttons, links, text-level blue */
+  --color-venice-dark: #0e3f59;
+  --color-ink: #1f3442; /* text */
+  --color-muted: #4e5f69; /* secondary text (passes 4.5:1 on merino) */
+  --color-defect: #9a3f2a; /* defects only */
+  --color-defect-soft: #f4dcd2;
+  --color-terra: #c4553a; /* defect verdict block */
+  --color-warn: #5c4a1e;
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-sans: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+}
+
+/* in the base layer so utility classes (text-ink on a link card, ...) still win */
+@layer base {
+  body {
+    margin: 0;
+    background: var(--color-merino);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  a {
+    color: var(--color-venice);
+  }
+  a:hover {
+    color: var(--color-venice-dark);
+  }
+}
+
+/* the two signature shapes of the style */
+@utility card-block {
+  border: 3px solid var(--color-ink);
+  border-radius: 22px;
+  background: var(--color-paper);
+  box-shadow: 8px 8px 0 var(--color-ink);
+}
+@utility shadow-block-sm {
+  box-shadow: 4px 4px 0 var(--color-ink);
+}

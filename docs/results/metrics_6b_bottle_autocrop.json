@@ -1,0 +1,12 @@
+{
+  "bottle": {
+    "image_auroc": 1.0,
+    "pixel_auroc": null,
+    "no_product_found": 0,
+    "n_train": 209,
+    "n_test": 83,
+    "bank_size": 5000,
+    "fit_s": 78.2,
+    "infer_ms_per_img": 226.6
+  }
+}

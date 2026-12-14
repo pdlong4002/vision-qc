@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 124">
+  <!-- Vision QC logo: 3x3 image patches, one flagged as anomalous (how PatchCore works) -->
+  <rect x="14" y="14" width="104" height="104" rx="24" fill="#1F3442"/>
+  <rect x="6" y="6" width="104" height="104" rx="24" fill="#FFFCF5" stroke="#1F3442" stroke-width="6"/>
+  <rect x="20" y="20" width="24" height="24" rx="6" fill="#84B3CE" stroke="#1F3442" stroke-width="4"/>
+  <rect x="50" y="20" width="24" height="24" rx="6" fill="#FFFCF5" stroke="#1F3442" stroke-width="4"/>
+  <rect x="80" y="20" width="24" height="24" rx="6" fill="#84B3CE" stroke="#1F3442" stroke-width="4"/>
+  <rect x="20" y="50" width="24" height="24" rx="6" fill="#FFFCF5" stroke="#1F3442" stroke-width="4"/>
+  <rect x="50" y="50" width="24" height="24" rx="6" fill="#84B3CE" stroke="#1F3442" stroke-width="4"/>
+  <rect x="80" y="50" width="24" height="24" rx="6" fill="#C4553A" stroke="#1F3442" stroke-width="4"/>
+  <rect x="20" y="80" width="24" height="24" rx="6" fill="#84B3CE" stroke="#1F3442" stroke-width="4"/>
+  <rect x="50" y="80" width="24" height="24" rx="6" fill="#FFFCF5" stroke="#1F3442" stroke-width="4"/>
+  <rect x="80" y="80" width="24" height="24" rx="6" fill="#84B3CE" stroke="#1F3442" stroke-width="4"/>
+</svg>

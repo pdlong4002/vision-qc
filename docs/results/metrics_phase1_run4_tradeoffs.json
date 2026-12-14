@@ -1,0 +1,23 @@
+{
+  "_source": "docs/EXPERIMENTS.md Run 4 (bottle, CPU, 2026-11-21)",
+  "bank_size": {
+    "coreset_ratio": [0.1, 0.05, 0.02, 0.01],
+    "bank": [21401, 10700, 4280, 2140],
+    "image_auroc": [1.0, 1.0, 1.0, 1.0],
+    "pixel_auroc": [0.9871, 0.9871, 0.987, 0.9869],
+    "single_image_ms": [1236, 1023, 429, 566]
+  },
+  "threshold_rules": {
+    "n_good": [20, 50, 209],
+    "worst_false_alarm_rate": {
+      "q99 of hold-out (old)": [0.55, 0.05, 0.0],
+      "mean + 3σ (chosen)": [0.10, 0.0, 0.0],
+      "max × 1.2": [0.0, 0.0, 0.0]
+    },
+    "worst_recall": {
+      "q99 of hold-out (old)": [1.0, 1.0, 1.0],
+      "mean + 3σ (chosen)": [1.0, 1.0, 1.0],
+      "max × 1.2": [0.97, 1.0, 1.0]
+    }
+  }
+}

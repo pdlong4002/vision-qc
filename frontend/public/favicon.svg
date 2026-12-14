@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 124">
+  <!-- Vision QC logo, favicon cut: 2x2 patches, one flagged -->
+  <rect x="4" y="4" width="116" height="116" rx="28" fill="#84B3CE" stroke="#1F3442" stroke-width="12"/>
+  <rect x="26" y="26" width="32" height="32" rx="8" fill="#FFFCF5" stroke="#1F3442" stroke-width="10"/>
+  <rect x="66" y="26" width="32" height="32" rx="8" fill="#FFFCF5" stroke="#1F3442" stroke-width="10"/>
+  <rect x="26" y="66" width="32" height="32" rx="8" fill="#FFFCF5" stroke="#1F3442" stroke-width="10"/>
+  <rect x="66" y="66" width="32" height="32" rx="8" fill="#C4553A" stroke="#1F3442" stroke-width="10"/>
+</svg>
